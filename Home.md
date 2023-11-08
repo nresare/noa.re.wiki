@@ -1,3 +1,3 @@
 Welcome to the noa.re wiki!
 
-[Ideas]
+This is just a space for very low friction persistent notes.
